@@ -78,6 +78,8 @@ La referencia es [DERIVATE 2026 en Figma](https://www.figma.com/design/rT5DxMSxg
 
 La implementación usa `#FFC907` como amarillo, `#2E9DF7` como azul, `#101010` como fondo oscuro y `#F7F5F0` como fondo claro. Las variables están centralizadas al inicio de `css/site.css`. Las fuentes son Barlow Condensed 800, Inter 400–800 e IBM Plex Mono 400/500.
 
+La renovación visual del 5 de diciembre de 2026 conserva esa paleta de Figma y la geometría de la marca. `css/premium.css` define la portada, los componentes compartidos y los ajustes globales; `css/premium-interior.css` adapta las páginas internas. Ambas hojas se cargan después de los estilos específicos. Los títulos editoriales usan Inter; los metadatos conservan IBM Plex Mono. La portada prioriza el propósito de la comunidad, fotografías reales y rutas a Summer Sprint, Entre Físicos y Equipo. La convocatoria de Entre Físicos mantiene los dos contadores y enlaces separados a inscripción y resúmenes. El acceso del encabezado y el pie lleva a la inscripción vigente de Entre Físicos 2027. No cambiar la paleta por colores de las webs usadas como referencias de composición.
+
 El isotipo y la marca tipográfica están en `assets/brand/`. La composición compartida del logo está definida por `.brand-lockup` en CSS: mantener la proporción del conjunto al cambiar su tamaño. Véase [origen de la marca](assets/brand/SOURCES.md).
 
 Las fotografías históricas de `assets/img/`, los recursos de `assets/sprint/` y los favicons anteriores se conservan. Las páginas renovadas usan copias WebP de `assets/media/`; los originales no se sustituyen. Las copias conservan la imagen completa, aunque algunas vistas usan `object-fit` para adaptarla al contenedor. Véase [origen y optimización de imágenes](assets/media/SOURCES.md).
